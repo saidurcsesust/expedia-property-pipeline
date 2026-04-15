@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+data/
+# Local environment files
+.env
+.env.*
+
+# Spark and notebook artifacts
+metastore_db/
+derby.log
+spark-warehouse/
+*.log
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Generated pipeline outputs
+data/changelog/
+data/processed/
+data/warehouse/
